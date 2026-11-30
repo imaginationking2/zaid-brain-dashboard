@@ -1,7 +1,7 @@
 window.ZAID_UAE_EARLY_WARNING = {
   "schema_version": 1,
-  "snapshot_id": "uae-public-watch-20261126-1900-flydubai-plan",
-  "checked_at": "2026-11-26T19:00:00Z",
+  "snapshot_id": "uae-public-watch-20261130-1631-ukmto227-rta",
+  "checked_at": "2026-11-30T16:31:00Z",
   "mode": "snapshot",
   "incidents": [
     {
@@ -3762,6 +3762,92 @@ window.ZAID_UAE_EARLY_WARNING = {
           "at": "2026-11-26T17:30:00Z",
           "kind": "update",
           "note": "Added qualified JMIC 117 indexed text, direct PDF unavailable. Reported two nearby explosions refine existing 222-26 description; no independent occurrence confirmation or new port effect. Original primary PDF, November 26 03:30 UTC first observation and November 25 21:30 UTC event unchanged. Prior visible summary retained: UKMTO Suspicious Activity warning 222-26 records a tanker master report of an explosion caused by an unknown projectile near the tanker about 50 nautical miles west of Dubai on November 25 at 21:30 UTC (01:30 UAE November 26). Crew all safe and accounted for; no damage or environmental impact reported at notice time. Authorities investigating; vessels advised to transit cautiously and report suspicious activity. First observed by watch November 26 at 03:30 UTC. No verified port closure, carrier stoppage or resident instruction."
+        }
+      ]
+    },
+    {
+      "id": "ukmto-warning-227-26-dibba-tug-20261128",
+      "revision": 1,
+      "title": "UKMTO-attributed 227-26: tug struck offshore near Dibba",
+      "summary": "Reuters syndication and indexed UKMTO 227-26 report a tug struck by an unknown object offshore near Dibba, UAE, November 28 at 23:00 UTC (03:00 UAE November 29). Reporting circulated November 30 around 10:59 UTC; reviewed by watch at 16:30 UTC. Direct official notice rendering incomplete. No verified crew status, responsible actor, new UAE port closure or civilian instruction. Separate from Oman notice 226-26; no inferred vessel linkage or present movements.",
+      "status": "active",
+      "severity": "watch",
+      "confidence": "medium",
+      "confidence_basis": "Attributed Reuters syndication plus indexed official notice identity; incomplete direct official rendering, no independent occurrence corroboration or crew/outcome verification established.",
+      "category": "maritime",
+      "geographies": [
+        "Offshore near Dibba, United Arab Emirates"
+      ],
+      "event_at": "2026-11-28T23:00:00Z",
+      "checked_at": "2026-11-30T16:30:00Z",
+      "resolved_at": null,
+      "sources": [
+        {
+          "name": "Reuters syndication via Devdiscourse",
+          "url": "https://www.devdiscourse.com/article/international/4013987-tanker-tug-struck-by-unidentified-projectiles-in-strait-of-hormuz-ukmto-says",
+          "access": "secondhand",
+          "description": "November 30 reporting around 10:59 UTC, reviewed at November 30 16:30 UTC watch. Attributes offshore Dibba tug strike November 28 23:00 UTC to UKMTO 227-26. Exact official issue clock unverified; reporting clock is not event/publication time of official notice. Crew status and responsible actor not verified.",
+          "published_at": null,
+          "checked_at": "2026-11-30T16:30:00Z"
+        },
+        {
+          "name": "UKMTO indexed 227-26 notice; direct rendering incomplete",
+          "url": "https://www.ukmto.org/recent-incidents?gsid=6462afdc-fd0f-4ef4-ae18-e8fbd1ef9238",
+          "access": "secondhand",
+          "description": "Official indexed notice identity supports attributed 227-26 account. Direct notice render incomplete at November 30 16:30 UTC; not direct full-document verification or comprehensive live incident coverage. Distinct from Oman 226-26.",
+          "published_at": null,
+          "checked_at": "2026-11-30T16:30:00Z"
+        }
+      ],
+      "unknowns": [
+        "Crew status, damage/environmental impact and responsible actor not verified here.",
+        "Exact official publication time unverified; published_at remains null.",
+        "No verified new UAE port closure or civilian instruction; no named vessel or current-movement inference."
+      ],
+      "history": [
+        {
+          "at": "2026-11-30T16:30:00Z",
+          "kind": "update",
+          "note": "First retained watch evidence in this reconciliation, after reporting circulated November 30 around 10:59 UTC. Event November 28 23:00 UTC distinct from reporting/review. Attributed evidence only with official rendering gap; separate Oman notice not merged."
+        }
+      ]
+    },
+    {
+      "id": "rta-e100-eid-service-suspension-20261201",
+      "revision": 1,
+      "title": "Planned RTA E100 suspension December 1\u20136; E101 alternative",
+      "summary": "RTA November 30 holiday service notice schedules suspension of E100 from Al Ghubaiba December 1\u20136, with E101 from Ibn Battuta as the alternative. Public parking free December 2\u20134 except multi-storey facilities. Planned service adjustment, not an emergency or general intercity-bus closure. No specific user journey or booking affected status established.",
+      "status": "active",
+      "severity": "informational",
+      "confidence": "high",
+      "confidence_basis": "Direct first-party RTA holiday service notice; confidence applies to published schedule, not actual operation or individual journeys.",
+      "category": "transport",
+      "geographies": [
+        "Dubai intercity bus E100 and E101",
+        "Dubai public parking"
+      ],
+      "event_at": null,
+      "checked_at": "2026-11-30T16:00:00Z",
+      "resolved_at": null,
+      "sources": [
+        {
+          "name": "RTA 55th Eid Al Etihad service hours notice",
+          "url": "https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/announcing-the-service-hours-for-the-55th-eid-al-etihad-holidays",
+          "access": "direct",
+          "description": "Issued November 30, exact publication clock not displayed; verified around 16:00 UTC. E100 Al Ghubaiba suspension December 1\u20136 only; E101 Ibn Battuta alternative. December 2\u20134 free public parking excludes multi-storey. Start/end clock instants not supplied; no midnight invented. Scheduled change, not emergency closure.",
+          "published_at": null,
+          "checked_at": "2026-11-30T16:00:00Z"
+        }
+      ],
+      "unknowns": [
+        "Exact publication and service-boundary clock times unavailable; event_at/published_at remain null.",
+        "No operation, user-specific trip effect or broader network closure inferred."
+      ],
+      "history": [
+        {
+          "at": "2026-11-30T16:00:00Z",
+          "kind": "update",
+          "note": "First observed direct November 30 RTA notice, approximate review time 16:00 UTC. Future December 1\u20136 service dates and December 2\u20134 parking dates kept separate from publication/review. Distinct planned route change, no duplicate existing record found."
         }
       ]
     }
