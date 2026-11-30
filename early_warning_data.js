@@ -1,7 +1,7 @@
 window.ZAID_UAE_EARLY_WARNING = {
   "schema_version": 1,
-  "snapshot_id": "uae-public-watch-20261130-1631-ukmto227-rta",
-  "checked_at": "2026-11-30T16:31:00Z",
+  "snapshot_id": "uae-public-watch-20261130-2000-ukmto228",
+  "checked_at": "2026-11-30T20:00:00Z",
   "mode": "snapshot",
   "incidents": [
     {
@@ -3848,6 +3848,45 @@ window.ZAID_UAE_EARLY_WARNING = {
           "at": "2026-11-30T16:00:00Z",
           "kind": "update",
           "note": "First observed direct November 30 RTA notice, approximate review time 16:00 UTC. Future December 1\u20136 service dates and December 2\u20134 parking dates kept separate from publication/review. Distinct planned route change, no duplicate existing record found."
+        }
+      ]
+    },
+    {
+      "id": "ukmto-warning-228-26-20261127",
+      "revision": 1,
+      "title": "UKMTO 228-26: time-late outbound tanker projectile report",
+      "summary": "Official UKMTO 228-26 reports a master account of an outbound tanker hit by an unknown projectile north of Khasab, Oman, in the Strait of Hormuz on November 27 at 20:18 UTC (00:18 UAE November 28). No casualties or environmental impact reported at issuance; cause/attribution unresolved. Public November 30, verified by watch at 20:00 UTC. Vessels advised to transit cautiously and report suspicious activity. No announced closure, verified new carrier restriction or UAE onshore threat. Distinct from 227-26 Dibba and 226-26 Limah.",
+      "status": "active",
+      "severity": "watch",
+      "confidence": "high",
+      "confidence_basis": "High confidence in directly verified official UKMTO report and its stated scope; occurrence remains an attributed master report, not independent corroboration or verified present outcome.",
+      "category": "maritime",
+      "geographies": [
+        "Strait of Hormuz north of Khasab, Oman"
+      ],
+      "event_at": "2026-11-27T20:18:00Z",
+      "checked_at": "2026-11-30T20:00:00Z",
+      "resolved_at": null,
+      "sources": [
+        {
+          "name": "UKMTO warning 228-26 official PDF",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/20261130-ukmto_warning_228-26.pdf?rev=95670ae3c02c47ef978e2c089e342b21",
+          "access": "direct",
+          "description": "Official PDF verified November 30 20:00 UTC watch. Publication date November 30 verified, exact official minute unknown; published_at null rather than invented midnight. Time-late master report November 27 20:18 UTC: outbound tanker hit by unknown projectile north of Khasab; no casualties or environmental impact reported at issuance. Vessel caution/reporting advice, no closure announcement. Secondary reproduction https://www.defconlevel.com/alert/2026-11-30-united-kingdom-maritime-trade-operations-ukmto-ukmto-warning-228-26 dates public posting 14:28 UTC; not adopted as official issue clock.",
+          "published_at": null,
+          "checked_at": "2026-11-30T20:00:00Z"
+        }
+      ],
+      "unknowns": [
+        "Cause/attribution and independent occurrence corroboration unresolved; no current vessel movements or named hull inferred.",
+        "Exact official publication minute unknown; November 30 issue date retained in text, published_at null.",
+        "No verified new UAE port closure, carrier restriction or onshore threat. No reported casualties/environmental impact describes notice-time reporting, not comprehensive clearance."
+      ],
+      "history": [
+        {
+          "at": "2026-11-30T20:00:00Z",
+          "kind": "update",
+          "note": "First watch observation of distinct 228-26 primary PDF. Incident November 27 20:18 UTC, November 30 publication date and November 30 20:00 UTC verification remain separate. No matching event/time found; 227 Dibba and 226 Limah not merged. All prior records and coverage preserved."
         }
       ]
     }
