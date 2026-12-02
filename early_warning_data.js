@@ -1,7 +1,7 @@
 window.ZAID_UAE_EARLY_WARNING = {
   "schema_version": 1,
-  "snapshot_id": "uae-public-watch-20261201-1000-etihad-conflict",
-  "checked_at": "2026-12-01T10:00:00Z",
+  "snapshot_id": "uae-public-watch-20261202-0730-rabdan",
+  "checked_at": "2026-12-02T07:30:00Z",
   "mode": "snapshot",
   "incidents": [
     {
@@ -3887,6 +3887,45 @@ window.ZAID_UAE_EARLY_WARNING = {
           "at": "2026-11-30T20:00:00Z",
           "kind": "update",
           "note": "First watch observation of distinct 228-26 primary PDF. Incident November 27 20:18 UTC, November 30 publication date and November 30 20:00 UTC verification remain separate. No matching event/time found; 227 Dibba and 226 Limah not merged. All prior records and coverage preserved."
+        }
+      ]
+    },
+    {
+      "id": "rabdan-marina-slipway-closure-adm-lmn65-20261202",
+      "revision": 1,
+      "title": "Rabdan Marina and Slipway: temporary scheduled closure",
+      "summary": "Abu Dhabi Maritime notice ADM/WMCC/LMN/2026/65, dated November 30, schedules Rabdan Marina and Slipway closed December 2 at 06:00 UAE to December 7 at 19:00 UAE. Approved water taxis are unaffected. First observed by this watch December 2 at 11:30 UAE. The notice separately lists five mapped channel portions without explicitly attaching the Rabdan time window; no whole-channel or port closure inferred.",
+      "status": "active",
+      "severity": "informational",
+      "confidence": "high",
+      "confidence_basis": "Primary Abu Dhabi Maritime notice verified by the parent watch; high confidence in the stated facility-specific scheduled restriction, not independent confirmation of on-site implementation.",
+      "category": "transport",
+      "geographies": [
+        "Rabdan Marina and Slipway, Abu Dhabi"
+      ],
+      "event_at": "2026-12-02T02:00:00Z",
+      "checked_at": "2026-12-02T07:30:00Z",
+      "resolved_at": null,
+      "sources": [
+        {
+          "name": "Abu Dhabi Maritime local marine notice ADM/WMCC/LMN/2026/65",
+          "url": "https://www.admaritime.ae/wp-content/uploads/sites/5/2026/12/ADM-WMCC-LMN-2026-65-TEMPORARY-CLOSURE-CHANNELS-MARINE-FACILITIES.pdf",
+          "access": "direct",
+          "description": "Official notice dated November 30, first observed in December 2 11:30 UAE watch; checked_at is that approximate watch time, not an exact retrieval second. Exact publication clock unknown. Rabdan Marina and Slipway scheduled closed December 2 06:00 to December 7 19:00 UAE; approved water taxis unaffected. Five separately mapped channel portions lack explicit association with this facility time window and are not generalized here.",
+          "published_at": null,
+          "checked_at": "2026-12-02T07:30:00Z"
+        }
+      ],
+      "unknowns": [
+        "Exact notice publication time unknown; date November 30 retained without inventing a timestamp.",
+        "No independent on-site implementation or reopening verification; scheduled end is not a verified resolution.",
+        "Separate mapped channel portions are not whole-channel closures and their timing is not inferred from the Rabdan facility window."
+      ],
+      "history": [
+        {
+          "at": "2026-12-02T07:30:00Z",
+          "kind": "update",
+          "note": "Added distinct facility-specific scheduled restriction from primary notice, first observed December 2 11:30 UAE. Scheduled start December 2 06:00 UAE precedes observation; notice dated November 30. Approved water taxis unaffected. No whole-channel or port closure inferred."
         }
       ]
     }
